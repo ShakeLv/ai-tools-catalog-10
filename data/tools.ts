@@ -11,6 +11,17 @@ export interface Tool {
 
 export const tools: Tool[] = [
   {
+    slug: "ai-tools-radar",
+    name: "AI Tools Radar",
+    description:
+      "AI tools directory and editorial platform for discovering, comparing, and tracking AI products, with daily AI industry news.",
+    categories: ["Search", "Productivity", "General Purpose"],
+    pricing: "Freemium",
+    url: "https://aitoolsradar.com",
+    logo: "https://aitoolsradar.com/favicon.ico",
+    featured: true,
+  },
+  {
     slug: "chatgpt",
     name: "ChatGPT",
     description:
